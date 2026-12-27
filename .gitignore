@@ -1,0 +1,11 @@
+# Raw and cleaned data: too large for GitHub, re-download from the TLC site
+*.parquet
+clean/
+taxi.duckdb
+taxi.duckdb.wal
+taxi_zone_lookup.csv
+data/
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
